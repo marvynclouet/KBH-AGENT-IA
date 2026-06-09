@@ -1,0 +1,44 @@
+# API
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+python-dotenv==1.0.1
+pydantic==2.7.1
+pydantic-settings==2.3.0
+
+# Database
+sqlalchemy==2.0.30
+asyncpg==0.29.0
+alembic==1.13.1
+
+# Supabase
+supabase==2.4.5
+
+# Claude / Anthropic
+anthropic==0.28.0
+
+# Discord
+discord.py==2.3.2
+
+# Celery + Redis
+celery==5.4.0
+redis==5.0.4
+kombu==5.3.7
+
+# Google Drive
+google-api-python-client==2.131.0
+google-auth==2.29.0
+google-auth-httplib2==0.2.0
+google-auth-oauthlib==1.2.0
+
+# PDF generation
+weasyprint==62.3
+
+# HTTP client
+httpx==0.27.0
+aiohttp==3.9.5
+
+# Utilities
+python-multipart==0.0.9
+tenacity==8.3.0
+structlog==24.2.0
+jinja2==3.1.4
